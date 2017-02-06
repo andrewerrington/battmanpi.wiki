@@ -1,0 +1,3 @@
+The software in the BattMan Pi GitHub repository is intended to duplicate all of the functions of the original BattMan II software. The original software was written in Borland C++ under Windows, and can be found in the self-extracting installer on the original project page. BattMan Pi software is written in Python, with a TKinter GUI. It has been released under the GPL with permission of the original author, but the license terms of the original software are unaffected.
+
+The format of the .ini file, which contains calibration settings for the BattMan Pi hardware has been changed. Older .ini files created for BattMan II are not compatible.
